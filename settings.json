@@ -1,0 +1,17 @@
+{
+  "workbench.colorTheme": "Catppuccin Mocha",
+  "workbench.iconTheme": "catppuccin-mocha",
+  "extensions.experimental.affinity": {
+    "asvetliakov.vscode-neovim": 1
+  },
+  "extensions.autoUpdate": false,
+  "update.mode": "none",
+  "hediet.vscode-drawio.appearance": "dark",
+  "security.workspace.trust.enabled": false,
+  "editor.minimap.enabled": false,
+  "files.trimTrailingWhitespace": true,
+  "workbench.editor.enablePreview": false,
+  "workbench.colorCustomizations": {
+    "editor.lineHighlightBackground": "#3c3836"
+  }
+}
