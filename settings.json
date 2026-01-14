@@ -1,5 +1,5 @@
 {
-  "workbench.colorTheme": "Catppuccin Mocha",
+  "workbench.colorTheme": "Gruvbox Dark Hard",
   "workbench.iconTheme": "catppuccin-mocha",
   "extensions.experimental.affinity": {
     "asvetliakov.vscode-neovim": 1
@@ -13,5 +13,14 @@
   "workbench.editor.enablePreview": false,
   "workbench.colorCustomizations": {
     "editor.lineHighlightBackground": "#3c3836"
-  }
+  },
+  "scm.defaultViewMode": "tree",
+  "explorer.confirmDelete": false,
+  "editor.mouseWheelZoom": true,
+  "window.titleBarStyle": "custom",
+  "window.customMenuBarAltFocus": false,
+  "[jsonc]": {
+    "editor.defaultFormatter": "esbenp.prettier-vscode"
+  },
+  "keyboard.dispatch": "keyCode"
 }
