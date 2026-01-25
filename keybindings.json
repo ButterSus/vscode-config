@@ -97,11 +97,11 @@
   {
     "key": "tab",
     "command": "workbench.action.nextEditorInGroup",
-    "when": "!editorTextFocus"
+    "when": "!editorTextFocus && !terminalFocus"
   },
   {
     "key": "shift+tab",
     "command": "workbench.action.previousEditorInGroup",
-    "when": "!editorTextFocus"
+    "when": "!editorTextFocus && !terminalFocus"
   }
 ]
