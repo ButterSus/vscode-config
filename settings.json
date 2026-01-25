@@ -17,6 +17,7 @@
   "scm.defaultViewMode": "tree",
   "explorer.confirmDelete": false,
   "editor.mouseWheelZoom": true,
+  "terminal.integrated.mouseWheelZoom": true,
   "window.titleBarStyle": "native",
   "window.customMenuBarAltFocus": false,
   "[jsonc]": {
@@ -30,6 +31,15 @@
   "window.commandCenter": false,
   "workbench.layoutControl.enabled": false,
   "chat.commandCenter.enabled": false,
+  "github.copilot.nextEditSuggestions.enabled": true,
+  "hediet.vscode-drawio.resizeImages": null,
+  "github.copilot.enable": {
+    "*": true,
+    "plaintext": false,
+    "markdown": true,
+    "scminput": false
+  },
+  "chat.viewSessions.orientation": "stacked",
   "vscode-neovim.ctrlKeysForNormalMode": [
     "a",
     "c",
@@ -58,5 +68,9 @@
     "down",
     "backspace",
     "delete"
-  ]
+  ],
+
+  // Windows-Specific Settings
+  "editor.fontFamily": "JetbrainsMono Nerd Font, 'monocraft', Consolas, 'Courier New', monospace",
+  "vscode-neovim.useWSL": true,
 }
