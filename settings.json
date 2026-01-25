@@ -23,6 +23,7 @@
   "[jsonc]": {
     "editor.defaultFormatter": "esbenp.prettier-vscode"
   },
+  "git.autofetch": false,
   "window.menuStyle": "custom",
   "keyboard.dispatch": "keyCode",
   "workbench.secondarySideBar.defaultVisibility": "hidden",
@@ -72,5 +73,5 @@
 
   // Windows-Specific Settings
   "editor.fontFamily": "JetbrainsMono Nerd Font, 'monocraft', Consolas, 'Courier New', monospace",
-  "vscode-neovim.useWSL": true,
+  "vscode-neovim.useWSL": true
 }
