@@ -103,5 +103,19 @@
     "key": "shift+tab",
     "command": "workbench.action.previousEditorInGroup",
     "when": "!editorTextFocus && !terminalFocus"
-  }
+  },
+  {
+      "key": "ctrl+n",
+      "command": "selectNextSuggestion",
+      "when": "suggestWidgetVisible"
+    },
+    {
+      "key": "ctrl+p",
+      "command": "selectPrevSuggestion",
+      "when": "suggestWidgetVisible"
+    },
+    {
+      "key": "ctrl+p",
+      "command": "-workbench.action.quickOpen"
+    }
 ]

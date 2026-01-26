@@ -1,4 +1,9 @@
 {
+  // Windows-Specific Settings
+  "editor.fontFamily": "JetbrainsMono Nerd Font, 'monocraft', Consolas, 'Courier New', monospace",
+  "vscode-neovim.useWSL": true,
+
+  // Cross-Platform Settings
   "workbench.colorTheme": "Gruvbox Dark Hard",
   "workbench.iconTheme": "catppuccin-mocha",
   "extensions.experimental.affinity": {
@@ -70,11 +75,6 @@
     "backspace",
     "delete"
   ],
-
-  // Windows-Specific Settings
-  "editor.fontFamily": "JetbrainsMono Nerd Font, 'monocraft', Consolas, 'Courier New', monospace",
-  "vscode-neovim.useWSL": true,
-  "gitlens.ai.model": "vscode",
-  "gitlens.ai.vscode.model": "copilot:gpt-4.1",
-  "editor.lineNumbers": "relative"
+  "editor.lineNumbers": "relative",
+  "python.analysis.typeCheckingMode": "standard"
 }
